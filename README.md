@@ -99,3 +99,4 @@ DATABASE_NAME=retail_dashboard
 3. **Forecast**: Navigate to "Forecast Models" to see AI predictions for specific products.
 4. **Team**: Visit the "Team" page to see project contributors and development roles.
 5. **Inventory**: Check the "Inventory Plan" for AI-recommeneded reorder quantities and risk levels.
+"# retail-dashboard-" 
